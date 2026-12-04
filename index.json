@@ -1,7 +1,88 @@
 {
   "format": 1,
-  "generated_at": "2026-11-23T10:36:38Z",
+  "generated_at": "2026-12-04T06:38:11Z",
   "builds": [
+    {
+      "id": "f3ea4e275afbeca0",
+      "kernel_release": "6.18.38-MiSTer",
+      "proc_version": "Linux version 6.18.38-MiSTer (saar@Gryphon) (arm-none-linux-gnueabihf-gcc (GNU Toolchain for the A-profile Architecture 10.2-2020.11 (arm-10.16)) 10.2.1 20201103, GNU ld (GNU Toolchain for the A-profile Architecture 10.2-2020.11 (arm-10.16)) 2.35.1.20201028) #1 SMP Thu Dec  3 20:31:49 CST 2026",
+      "vermagic": "6.18.38-MiSTer SMP mod_unload ARMv7 p2v8 ",
+      "kernel_build_time": "2026-12-03T12:31:49Z",
+      "linux_releases": [
+        "261203"
+      ],
+      "source_commit": "4b7c297c2b24c9e1a09fa221277c088f069e176f",
+      "recipe": "99b73bcfd6ccc7c6e25c63da113358e22a631e6f",
+      "recipe_commit": "a9df231f6fd5cb3f0c89a4b4ba435ef439783ab5",
+      "tag": "6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf",
+      "built_at": "2026-12-04T06:35:41Z",
+      "run_url": "https://github.com/trois-six/misterstation-kernel-modules/actions/runs/47280494702",
+      "files": [
+        {
+          "name": "mc.ko",
+          "size": 51988,
+          "md5": "6db01c550f2c9b51b540f1a2695bcd43",
+          "sha256": "b35afdf00861957e4f3ac137311eeb1dea5833a042f0488857cfb4aeea4961ca",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/mc.ko"
+        },
+        {
+          "name": "uvc.ko",
+          "size": 3912,
+          "md5": "ee91cc6a6f3e5a81fad6858859b94aae",
+          "sha256": "a5d403b629e3c53a0deee6ae7e9f9f9c8c7b51e08ee64b3f322a869cafbd2963",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/uvc.ko"
+        },
+        {
+          "name": "videobuf2-common.ko",
+          "size": 62308,
+          "md5": "1c254c5bef71c767502659081690b458",
+          "sha256": "1632e9405a5d69a3b9e3f396b59b730f356b0c7c8602bda4b2d4701c79755bb7",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/videobuf2-common.ko"
+        },
+        {
+          "name": "videobuf2-memops.ko",
+          "size": 4604,
+          "md5": "57e3ee3957b8b2d331975ab3853fc5dd",
+          "sha256": "78d8d68b166b8d9eff57b9e1fa2ab20190b9a1b0c8f1061fcbc2c0bd60b96577",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/videobuf2-memops.ko"
+        },
+        {
+          "name": "videobuf2-vmalloc.ko",
+          "size": 6664,
+          "md5": "da116621a78319fed3c36c6f06ea0bed",
+          "sha256": "def3c1b307efa261b5fd52cee99453466907c4a79421ed783367d5a7cde60c63",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/videobuf2-vmalloc.ko"
+        },
+        {
+          "name": "videodev.ko",
+          "size": 325652,
+          "md5": "b34068734676621cfc829d3cf7450bb5",
+          "sha256": "a769425d5102b2b8b34346f854ce9ebebcac54f3cb23ce653566cbb4adf5e619",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/videodev.ko"
+        },
+        {
+          "name": "videobuf2-v4l2.ko",
+          "size": 29344,
+          "md5": "9931ebd0b60ab5dd935d383bcaa9b39f",
+          "sha256": "25a959594ec3679be845c7cab850961f319c288c91f821423851d6a1b490c5c1",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/videobuf2-v4l2.ko"
+        },
+        {
+          "name": "uvcvideo.ko",
+          "size": 132632,
+          "md5": "75aad8e6f495aa27d91c4638db557f40",
+          "sha256": "16ed132fe4cab26705b1a2d08d9d9830d734dd05e8418adc7b2919da4675659b",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/uvcvideo.ko"
+        },
+        {
+          "name": "manifest.json",
+          "size": 1851,
+          "md5": "a931d99dcbc3ad7948bc2e22a9fb35ee",
+          "sha256": "adaa008574498f1e1dbf7104ae8168cf93c9bfb9a733a3396f8c003546965208",
+          "url": "https://github.com/trois-six/misterstation-kernel-modules/releases/download/6.18.38-MiSTer_f3ea4e275afbeca0_99b73bcf/manifest.json"
+        }
+      ]
+    },
     {
       "id": "3a53fb98bca8210a",
       "kernel_release": "6.18.38-MiSTer",
